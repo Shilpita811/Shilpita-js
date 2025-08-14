@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css grid</title>
+    <style>
+        .container {
+            display: grid;
+            grid-template-areas:
+                'navbar navbar navbar navbar'
+                'section section section aside'
+                'footer footer footer footer';
+            grid-gap: 1rem;
+        }
+
+        .item {
+            background-color: yellow;
+            border: 3px solid black;
+            padding: 12px 23px;
+            
+
+        }
+
+        #navbar {
+            grid-area: navbar;
+        }
+
+        #section {
+            grid-area: section;
+        }
+
+        #aside {
+            grid-area: aside;
+
+        }
+        footer{
+            grid-area: footer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div id="navbar" class="item">
+            Home About ContactUs
+        </div>
+        <div id="section" class="item"> Lorem, ipsum dolor sit amet consectetur adipisicing elit. Praesentium aspernatur quisquam beatae similique dicta quasi sed facere eum, ut consectetur quam reiciendis repellendus iste dolorem molestiae mollitia cupiditate accusamus? Distinctio. Lorem ipsum dolor sit amet consectetur adipisicing elit. Est, expedita id, aperiam libero perspiciatis sint, officiis eum adipisci sapiente eveniet eos aut ea modi vero corrupti facilis reprehenderit incidunt deleniti? Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut natus quo culpa velit ipsam totam perferendis fuga eaque corporis, quisquam facilis exercitationem minima nulla quasi ea recusandae? Eos, voluptates esse. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa quod vero dignissimos natus ex itaque corporis est numquam! Autem impedit quibusdam facere enim error, sint debitis commodi quidem fugiat repellat. Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam porro, provident recusandae itaque fugit vero perferendis maxime fugiat accusamus velit minus voluptatem officiis consequatur ea, sit aliquam doloribus iusto quisquam. Lorem ipsum dolor sit amet consectetur adipisicing elit. A eos eaque magnam, saepe vero reiciendis, necessitatibus fugiat totam maxime earum dolor voluptatum eligendi minima! Quidem facere sequi consectetur vel magnam? Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil omnis voluptatem architecto impedit suscipit repellendus unde deleniti eaque quisquam? Non distinctio dignissimos tempore eveniet minima blanditiis? Recusandae ipsum praesentium ea. Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum odit accusamus eaque adipisci, reiciendis veniam obcaecati. Libero, repudiandae laborum earum sunt, possimus quod quo ipsam atque dignissimos doloremque quis recusandae.</div>
+        <div id="aside" class="item"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat, adipisci quas. Sit! Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem molestiae ducimus illum! Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam id magnam totam. Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit nemo accusamus totam. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Numquam minus dolore ratione? Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque amet velit <sed class="lorem12"></sed></div>
+        <footer class="item">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque necessitatibus obcaecati accusamus?
+        </footer>
+        
+
+    </div>
+
+
+    
+</body>
+</html>
